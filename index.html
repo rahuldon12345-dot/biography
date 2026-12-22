@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rahul Das — Cloud Data Solution Architect | Available for Hire</title>
+<meta name="description" content="15+ years building enterprise data platforms. Teradata to Snowflake migrations, Informatica, AWS, Azure, agentic AI. Available now.">
+<style>
+  :root{
+    --ink:#0b1020; --ink2:#141b34; --paper:#f6f4ef; --accent:#ffb400; --accent2:#00d1b2;
+    --muted:#9aa3bf; --card:#ffffff; --line:#e4e0d6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* top ticker */
+  .ticker{background:var(--accent);color:var(--ink);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;overflow:hidden;white-space:nowrap}
+  .ticker div{display:inline-block;padding:9px 0;animation:scroll 28s linear infinite}
+  .ticker span{margin:0 28px}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* hero */
+  .hero{background:radial-gradient(1200px 500px at 85% -10%,#24306b 0%,transparent 60%),var(--ink);color:#fff;padding:72px 0 88px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:48px 48px;pointer-events:none}
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.35fr .9fr;gap:48px;align-items:center}
+  .badge{display:inline-flex;align-items:center;gap:10px;background:rgba(0,209,178,.12);border:1px solid var(--accent2);color:var(--accent2);padding:6px 14px;border-radius:99px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--accent2);animation:pulse 1.6s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(0,209,178,.7)}100%{box-shadow:0 0 0 12px rgba(0,209,178,0)}}
+  h1{font-size:clamp(40px,6.4vw,76px);line-height:1.02;margin:22px 0 14px;font-weight:900;letter-spacing:-.02em}
+  h1 em{font-style:normal;color:var(--accent)}
+  .lead{font-size:20px;color:#cdd3ea;max-width:34em}
+  .lead b{color:#fff}
+  .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+  .btn{display:inline-block;padding:15px 26px;border-radius:10px;font-weight:800;text-decoration:none;font-size:16px;transition:transform .15s, box-shadow .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.primary{background:var(--accent);color:var(--ink);box-shadow:0 8px 24px rgba(255,180,0,.35)}
+  .btn.ghost{border:2px solid rgba(255,255,255,.35);color:#fff}
+  .btn.ghost:hover{border-color:#fff}
+
+  /* spec card (product-ad style) */
+  .spec{background:linear-gradient(160deg,#1a2350,#10162f);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:30px;box-shadow:0 30px 60px rgba(0,0,0,.45);transform:rotate(1.5deg)}
+  .avatar{width:92px;height:92px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#ff6a3d);display:grid;place-items:center;font-size:38px;font-weight:900;color:var(--ink);margin-bottom:16px}
+  .spec h2{font-size:24px}
+  .spec .role{color:var(--accent2);font-weight:700;margin-bottom:18px}
+  .spec ul{list-style:none}
+  .spec li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px dashed rgba(255,255,255,.15);font-size:15px}
+  .spec li span:first-child{color:var(--muted)}
+  .spec li span:last-child{font-weight:700;text-align:right}
+  .stamp{position:absolute;top:-16px;right:-12px;background:var(--accent);color:var(--ink);font-weight:900;font-size:12px;letter-spacing:.1em;padding:8px 14px;border-radius:6px;transform:rotate(6deg);text-transform:uppercase}
+  .spec-wrap{position:relative}
+
+  /* stats strip */
+  .stats{background:var(--ink2);color:#fff;border-top:4px solid var(--accent)}
+  .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-top:34px;padding-bottom:34px;text-align:center}
+  .stat b{display:block;font-size:44px;font-weight:900;color:var(--accent);line-height:1}
+  .stat span{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+
+  section{padding:76px 0}
+  .kicker{font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#c47f00}
+  h2.title{font-size:clamp(28px,4vw,42px);font-weight:900;letter-spacing:-.01em;margin:8px 0 12px}
+  .sub{color:#555;max-width:40em;margin-bottom:38px;font-size:18px}
+
+  /* why hire */
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;transition:transform .2s, box-shadow .2s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(11,16,32,.12)}
+  .ico{font-size:30px;margin-bottom:10px}
+  .card h3{font-size:19px;margin-bottom:6px}
+  .card p{color:#555;font-size:15px}
+
+  /* experience */
+  .dark{background:var(--ink);color:#fff}
+  .dark .kicker{color:var(--accent)}
+  .dark .sub{color:#b4bbd6}
+  .timeline{border-left:3px solid var(--accent);padding-left:30px;display:grid;gap:34px}
+  .job{position:relative}
+  .job::before{content:"";position:absolute;left:-40px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--ink);border:4px solid var(--accent)}
+  .job .when{color:var(--accent2);font-weight:700;font-size:14px;letter-spacing:.04em}
+  .job h3{font-size:22px;margin:2px 0}
+  .job .co{color:#cdd3ea;margin-bottom:10px}
+  .job ul{padding-left:18px;color:#d5daf0}
+  .job li{margin:5px 0}
+  .job li b{color:#fff}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .tag{font-size:12.5px;padding:4px 11px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:#dfe4f7}
+
+  /* skills */
+  .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .skill-group{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .skill-group h3{font-size:15px;text-transform:uppercase;letter-spacing:.1em;color:#c47f00;margin-bottom:12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:var(--paper);border:1px solid var(--line);padding:6px 12px;border-radius:8px;font-size:14px;font-weight:600}
+  .chip.hot{background:var(--ink);color:var(--accent);border-color:var(--ink)}
+
+  /* certs & awards */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .list{list-style:none}
+  .list li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:baseline}
+  .list li::before{content:"★";color:var(--accent);flex:none}
+  .list small{color:#777;margin-left:auto;white-space:nowrap}
+
+  /* final CTA */
+  .final{background:linear-gradient(135deg,var(--accent),#ff8a3d);color:var(--ink);text-align:center;padding:84px 0}
+  .final h2{font-size:clamp(32px,5vw,58px);font-weight:900;line-height:1.05;letter-spacing:-.02em}
+  .final p{font-size:20px;margin:14px auto 30px;max-width:30em}
+  .final .btn.primary{background:var(--ink);color:#fff;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+  .final .btn.ghost{border-color:var(--ink);color:var(--ink)}
+  .contacts{margin-top:26px;font-weight:700;display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center}
+  footer{background:var(--ink);color:var(--muted);text-align:center;padding:22px;font-size:13px}
+
+  @media(max-width:860px){
+    .hero .wrap,.two,.skills{grid-template-columns:1fr}
+    .grid3{grid-template-columns:1fr}
+    .stats .wrap{grid-template-columns:repeat(2,1fr);gap:24px}
+    .spec{transform:none}
+  }
+  @page{margin:10mm}
+  @media print{
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .ticker,.cta,.btn,.badge .dot{display:none!important}
+    .spec,.stamp{transform:none}
+    .card,.job,.skill-group,.stat{break-inside:avoid}
+    section{padding:36px 0}
+    .hero{padding:40px 0 48px}
+    a{text-decoration:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="ticker"><div>
+  <span>★ Now Hiring-Ready</span><span>Cloud Data Solution Architect</span><span>15+ Years Experience</span><span>Teradata → Snowflake</span><span>Agentic AI</span><span>Available Immediately</span>
+  <span>★ Now Hiring-Ready</span><span>Cloud Data Solution Architect</span><span>15+ Years Experience</span><span>Teradata → Snowflake</span><span>Agentic AI</span><span>Available Immediately</span>
+</div></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="badge"><i class="dot"></i> Open to new opportunities</span>
+      <h1>Your data platform deserves <em>a proven architect.</em></h1>
+      <p class="lead"><b>Rahul Das</b> — Cloud Data Solution Architect with <b>15+ years</b> delivering enterprise-scale data solutions for <b>Fortune 500</b> clients in Healthcare, Insurance and Retail. From legacy Teradata to Snowflake, with agentic&nbsp;AI to ship faster.</p>
+      <div class="cta">
+        <a class="btn primary" href="#contact">Hire Rahul →</a>
+        <a class="btn ghost" href="#experience">See the track record</a>
+      </div>
+    </div>
+    <div class="spec-wrap">
+      <div class="stamp">Available Now</div>
+      <aside class="spec">
+        <div class="avatar">RD</div>
+        <h2>Rahul Das</h2>
+        <div class="role">Cloud Data Solution Architect</div>
+        <ul>
+          <li><span>Experience</span><span>15+ years</span></li>
+          <li><span>Specialty</span><span>Cloud data modernization</span></li>
+          <li><span>Clients</span><span>Anthem / Elevance, Apple</span></li>
+          <li><span>Current</span><span>IBM — Solution Architect, AI &amp; Cloud Data Platforms</span></li>
+          <li><span>Location</span><span>Kolkata, India</span></li>
+          <li><span>Experience in</span><span>India &amp; USA</span></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>15+</b><span>Years in data</span></div>
+    <div class="stat"><b>50+</b><span>ETL workflows built</span></div>
+    <div class="stat"><b>10M+</b><span>Records processed daily</span></div>
+    <div class="stat"><b>500+</b><span>Apple stores supported</span></div>
+  </div>
+</div>
+
+<section id="why">
+  <div class="wrap">
+    <div class="kicker">Why hire Rahul</div>
+    <h2 class="title">What you get on day one</h2>
+    <p class="sub">A hands-on architect who has already done the hard migrations — and can lead the team that does yours.</p>
+    <div class="grid3">
+      <div class="card"><div class="ico">☁️</div><h3>Cloud modernization</h3><p>Moved on-prem Teradata workloads to Snowflake, improving scalability, agility and operating efficiency for a Fortune 500 payer.</p></div>
+      <div class="card"><div class="ico">🤖</div><h3>Agentic AI in delivery</h3><p>Applies agentic AI techniques, RAG and embeddings, and modern AI IDEs (Windsurf, Kiro, IBM BOB) to speed up development.</p></div>
+      <div class="card"><div class="ico">🏥</div><h3>Deep domain knowledge</h3><p>Member Enrollment, Claims Processing and Provider Management in healthcare, plus insurance and retail reporting.</p></div>
+      <div class="card"><div class="ico">⚙️</div><h3>Enterprise-scale ETL</h3><p>50+ Informatica PowerCenter workflows on Teradata, processing 10M+ records every day.</p></div>
+      <div class="card"><div class="ico">🤝</div><h3>Client-facing leader</h3><p>Led distributed teams, mentored juniors and managed stakeholders on-site in Richmond, Virginia for 7 years.</p></div>
+      <div class="card"><div class="ico">🏆</div><h3>Recognized by employers</h3><p>IBM Manager's Choice (2023), Deep Skill &amp; Onsite Talent (2022), Spark Award (2021).</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="dark">
+  <div class="wrap">
+    <div class="kicker">Track record</div>
+    <h2 class="title">Results, not just responsibilities</h2>
+    <p class="sub">Three employers, three industries, one consistent pattern: complex data moved safely and made faster.</p>
+    <div class="timeline">
+
+      <div class="job">
+        <div class="when">SEP 2013 – PRESENT · Kolkata, India · Richmond, Virginia, USA</div>
+        <h3>Solution Architect, AI &amp; Cloud Data Platforms — IBM India Pvt Ltd</h3>
+        <div class="co">EDWard &amp; DX Team · Anthem Inc. (Elevance Health), US · On-site Apr 2018 – Sep 2025</div>
+        <ul>
+          <li>Migrated legacy on-prem applications to <b>AWS, GCP and Snowflake</b>, using agentic AI to raise development speed.</li>
+          <li>Architected <b>50+ ETL workflows</b> on Informatica PowerCenter 9.1 and Teradata, processing <b>10M+ records daily</b>.</li>
+          <li>Modernized Teradata on-prem systems by moving data workloads to <b>Snowflake</b>.</li>
+          <li>Led initiatives to enhance and optimize the client's Data Warehouse in line with business goals.</li>
+        </ul>
+        <div class="tags"><span class="tag">Informatica</span><span class="tag">Teradata</span><span class="tag">Snowflake</span><span class="tag">Netezza</span><span class="tag">Control-M</span><span class="tag">Unix/Linux</span></div>
+      </div>
+
+      <div class="job">
+        <div class="when">DEC 2012 – SEP 2013 · Kolkata, India</div>
+        <h3>Programmer Analyst — Cognizant</h3>
+        <div class="co">HSBC-AXA ASIA Insurance Migration</div>
+        <ul>
+          <li>Migrated <b>5M+ policy records</b> from HSBC legacy systems to the AXA SAS data model with <b>zero data loss</b>.</li>
+          <li>Designed the ODS and Enquiry Layer, cutting query response time by <b>50%</b>.</li>
+          <li>Automated test scripts that lifted QA efficiency by <b>30%</b>; worked with 10+ stakeholders.</li>
+        </ul>
+        <div class="tags"><span class="tag">Oracle 9i</span><span class="tag">PL/SQL</span><span class="tag">Informatica</span><span class="tag">Unix</span></div>
+      </div>
+
+      <div class="job">
+        <div class="when">JUL 2010 – NOV 2012 · Bhubaneswar, India</div>
+        <h3>Programmer Analyst — Exilant Technologies</h3>
+        <div class="co">Apple Retail Reporting Enhancement</div>
+        <ul>
+          <li>Built an end-to-end pipeline from SAP to Teradata/Oracle supporting <b>500+ Apple stores</b> worldwide.</li>
+          <li>Delivered real-time sales and productivity dashboards in Corda BI for executives.</li>
+          <li>Tuned procedures and shell scripts, making report generation <b>45% faster</b>.</li>
+        </ul>
+        <div class="tags"><span class="tag">Teradata</span><span class="tag">Oracle</span><span class="tag">SAP</span><span class="tag">Crystal Reports</span><span class="tag">Hadoop</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="kicker">Tech stack</div>
+    <h2 class="title">The toolbox</h2>
+    <p class="sub">Highlighted skills are the ones recruiters ask about most.</p>
+    <div class="skills">
+      <div class="skill-group"><h3>Cloud &amp; Data Platforms</h3><div class="chips"><span class="chip hot">Snowflake</span><span class="chip hot">AWS</span><span class="chip hot">Azure</span><span class="chip hot">Teradata</span><span class="chip">Oracle</span><span class="chip">Netezza</span></div></div>
+      <div class="skill-group"><h3>AI Skills</h3><div class="chips"><span class="chip hot">Agentic AI</span><span class="chip hot">RAG</span><span class="chip">Embeddings</span><span class="chip">Orchestration</span><span class="chip">Windsurf</span><span class="chip">Kiro</span><span class="chip">IBM BOB</span></div></div>
+      <div class="skill-group"><h3>ETL &amp; Integration</h3><div class="chips"><span class="chip hot">Informatica PowerCenter</span><span class="chip">AWS Glue</span><span class="chip">Control-M</span><span class="chip">Unix/Linux Shell</span></div></div>
+      <div class="skill-group"><h3>Big Data &amp; Analytics</h3><div class="chips"><span class="chip">Hadoop</span><span class="chip">Apache Spark</span><span class="chip">Apache Kafka</span><span class="chip">Apache Pig</span><span class="chip">Scala</span></div></div>
+      <div class="skill-group"><h3>Programming</h3><div class="chips"><span class="chip hot">Python</span><span class="chip hot">SQL</span><span class="chip">PL/SQL</span><span class="chip">JavaScript</span><span class="chip">BTEQ</span></div></div>
+      <div class="skill-group"><h3>Modelling &amp; BI</h3><div class="chips"><span class="chip">Data Modelling (Teradata, Snowflake)</span><span class="chip">SAP PowerDesigner</span><span class="chip">Crystal Reports</span><span class="chip">Corda</span><span class="chip">BI Dashboards</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap two">
+    <div>
+      <div class="kicker">Certified</div>
+      <h2 class="title">Credentials</h2>
+      <ul class="list">
+        <li>AWS Certified Cloud Practitioner</li>
+        <li>Microsoft Certified: Azure Fundamentals</li>
+        <li>Snowflake Certification</li>
+        <li>Advanced Teradata <small>Teradata Corp.</small></li>
+        <li>Informatica PowerCenter 9.0 &amp; BDM</li>
+        <li>Spark, Kafka, Scala, Pig, Hadoop <small>IBM / Big Data Univ.</small></li>
+        <li>AI Security, Python Bootcamp <small>Udemy</small></li>
+        <li>Microservices, DevOps, Scrum &amp; Kanban</li>
+      </ul>
+    </div>
+    <div>
+      <div class="kicker">Recognition</div>
+      <h2 class="title">Awards</h2>
+      <ul class="list">
+        <li>Manager's Choice Award <small>IBM · 2023</small></li>
+        <li>Deep Skill &amp; Onsite Talent Award <small>IBM · 2022</small></li>
+        <li>Spark Award <small>IBM · 2021</small></li>
+        <li>Delivery Excellence Award <small>Cognizant · 2013</small></li>
+        <li>In-Credible Award, PL/SQL data generation tool <small>2012</small></li>
+      </ul>
+      <div class="kicker" style="margin-top:28px">Education</div>
+      <p style="font-weight:700;margin-top:6px">B.Tech, Information Technology</p>
+      <p style="color:#555">West Bengal University of Technology · 2010</p>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="contact">
+  <div class="wrap">
+    <h2>Looking for a data architect?<br>Let's talk.</h2>
+    <p>Available for senior data engineering and cloud architecture roles. Quick to respond, quick to ramp up.</p>
+    <div class="cta" style="justify-content:center">
+      <a class="btn primary" href="mailto:rhul_das007@yahoo.co.in?subject=Opportunity%20for%20Rahul%20Das">Email Rahul</a>
+      <a class="btn ghost" href="https://linkedin.com/in/rahul-das-97291724" target="_blank" rel="noopener">View LinkedIn</a>
+    </div>
+    <div class="contacts">
+      <span>✉ rhul_das007@yahoo.co.in</span>
+      <span>☎ +91 943-294-3986</span>
+      <span>📍 Kolkata, India</span>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Rahul Das · References available upon request</footer>
+
+</body>
+</html>
